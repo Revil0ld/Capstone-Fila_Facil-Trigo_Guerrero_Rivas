@@ -3,7 +3,7 @@ Fila Fácil
 
 Fila Fácil es una aplicación móvil para consultar supermercados cercanos y compartir información de aforo. El mapa combina un catálogo de locales con datos colaborativos de presencia, filtros, favoritos y herramientas de comunicación y moderación.
 
-## Funcionalidades
+## Descripción funcional
 
 - Mapa de supermercados y consulta por zona visible, con ubicación del dispositivo o una zona predeterminada si no se concede el permiso.
 - Filtros por cadena, aforo y favoritos.
@@ -21,12 +21,12 @@ Fila Fácil es una aplicación móvil para consultar supermercados cercanos y co
 
 Las versiones instaladas están en [package.json](./package.json). La configuración de compilaciones está en [eas.json](./eas.json).
 
-## Requisitos
+## Requisitos tecnologicos
 
 - Node.js compatible con `--experimental-strip-types` (Node 22.6 o posterior recomendado).
 - npm.
 - Un proyecto Supabase configurado con el esquema y las migraciones de este repositorio.
-- Para ejecutar en un dispositivo, Expo Go para las funciones compatibles o un development build cuando se necesiten módulos nativos no incluidos en Expo Go.
+- Para ejecutar en un dispositivo, Expo Go para las funciones compatibles.
 
 ## Ejecución local
 
@@ -69,20 +69,15 @@ npx expo lint
 npx tsc --noEmit
 ```
 
-La suite automatizada existente contiene 13 pruebas de funciones de dominio; no es una suite de integración ni acredita el comportamiento de servicios externos. El plan manual y el alcance pendiente están en [pruebas](./docs/pruebas.md).
 
 ## Integrantes y roles
 
-El repositorio no identifica integrantes ni asignaciones nominales. Para no atribuir responsabilidades sin evidencia, se dejan definidos los roles funcionales a completar por el equipo:
-
 | Integrante | Rol / responsabilidad |
 |---|---|
-| Por asignar | Producto y priorización |
-| Por asignar | Aplicación móvil |
-| Por asignar | Backend y datos (Supabase) |
-| Por asignar | QA y documentación |
-
-Una persona puede cubrir más de un rol; reemplaza “Por asignar” por los nombres acordados.
+| Gonzalo Guerrero | Producto y priorización |
+| Cristobal Trigo | Aplicación móvil |
+| Cristobal Trigo | Backend y datos (Supabase) |
+| Ariel Rivas | QA y documentación |
 
 ## Metodología
 
@@ -94,9 +89,8 @@ Metodologia Agíl
 - [Diagramas UML adicionales](./docs/diagramas-uml-adicionales.md): casos de uso, chat y votaciones.
 - [Arquitectura y modelo de datos](./docs/arquitectura-modelo-datos.md): diagramas Mermaid de componentes y entidades.
 
-
 ## Datos y servicios externos
 
-El esquema y sus cambios están representados por [esquema-public.sql](./esquema-public.sql) y las migraciones de [supabase/migrations](./supabase/migrations). El catálogo puede ser importado desde OpenStreetMap siguiendo [supabase/README.md](./supabase/README.md). Esa guía describe una operación que modifica la base de datos configurada; úsala solo contra el entorno deseado y con credenciales apropiadas.
+El catálogo es importado desde OpenStreetMap siguiendo realizando una inyeccion a supabase. Esa guía describe una operación que modifica la base de datos configurada; úsala solo contra el entorno deseado y con credenciales apropiadas.
 
 El mapa emplea teselas de OpenStreetMap y servicios externos; su disponibilidad depende de conexión y de dichos proveedores.
