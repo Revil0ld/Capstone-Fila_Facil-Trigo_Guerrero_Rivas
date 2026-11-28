@@ -3,6 +3,15 @@ Fila Fácil
 
 Fila Fácil es una aplicación móvil para consultar supermercados cercanos y compartir información de aforo. El mapa combina un catálogo de locales con datos colaborativos de presencia, filtros, favoritos y herramientas de comunicación y moderación.
 
+## PRODUCT VISION – FILA FÁCIL
+- Para personas que compran en supermercados
+- Que necesitan conocer el aforo antes de decidir dónde comprar
+- El producto Fila Fácil
+- Es una aplicación móvil colaborativa
+- Que permite consultar supermercados cercanos y estimaciones de aforo
+- A diferencia de acudir al supermercado sin información previa
+- Nuestro producto reúne mapa, filtros y datos compartidos por usuarios para facilitar la decisión.
+
 ## Descripción funcional
 
 - Mapa de supermercados y consulta por zona visible, con ubicación del dispositivo o una zona predeterminada si no se concede el permiso.
