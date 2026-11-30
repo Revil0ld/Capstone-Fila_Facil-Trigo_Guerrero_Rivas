@@ -94,9 +94,10 @@ Metodologia Agíl
 
 ## Arquitectura y documentación
 
-- [Diagrama UML de secuencia](./docs/diagrama-uml.md): búsqueda de supermercados y carga de aforo en el mapa nativo.
-- [Diagramas UML adicionales](./docs/diagramas-uml-adicionales.md): casos de uso, chat y votaciones.
-- [Arquitectura y modelo de datos](./docs/arquitectura-modelo-datos.md): diagramas Mermaid de componentes y entidades.
+- [Diagrama UML de secuencia]:(Fase 2/Evidencias Proyecto/Evidencias de Documentacion/UML's/UML flujo colores por aforo supermercado.pdf): búsqueda de supermercados y carga de aforo en el mapa nativo.
+- [Diagramas UML adicionales](Fase 2/Evidencias Proyecto/Evidencias de Documentacion/UML's): casos de uso, chat y votaciones.
+- [Diagrama Arquitectura](Fase 2/Evidencias Proyecto/Evidencias de Documentacion/Diagrama arquitectura FF.pdf): Diagramas de componentes y entidades.
+- [Diagrama modelo de datos](Fase 2/Evidencias Proyecto/Evidencias de Documentacion/Diagrama Entidad - Relación.pdf): Diagrama de relación entre tabla de base de datos
 
 ## Datos y servicios externos
 
