@@ -1,4 +1,4 @@
-# Capstone-Cola_Facil-Trigo_Guerrero_Rivas
+# Capstone-Fila_Fácil-Trigo_Guerrero_Rivas
 Fila Fácil
 
 Fila Fácil es una aplicación móvil para consultar supermercados cercanos y compartir información de aforo. El mapa combina un catálogo de locales con datos colaborativos de presencia, filtros, favoritos y herramientas de comunicación y moderación.
